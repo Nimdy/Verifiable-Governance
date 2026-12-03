@@ -5,5 +5,6 @@ body:
   - type: textarea
     attributes:
       label: Question
+      description: Do not paste credentials, signing keys, or database URLs.
     validations:
       required: true

@@ -1,10 +1,10 @@
 # Public demonstration plan
 
-Nothing in this plan has been deployed. Do not treat a local port as a public URL.
+The static site is `index.html` and `records/`. A local port is not a public URL.
 
 ## Three surfaces
 
-1. **This static site.** `index.html` can be published later with GitHub Pages from a public `Verifiable-Governance` repository. It has no database and no secrets. Creating that remote requires a separate decision from the owner.
+1. **This static site.** `index.html` is published with GitHub Pages from [Nimdy/Verifiable-Governance](https://github.com/Nimdy/Verifiable-Governance). It has no database and no secrets.
 
 2. **Voting demonstration.** A fresh data directory, the host, and the platform UI. Secret ballots are encrypted in the visitor's browser. The host still holds the board and runs the tally, so a pure static host is only the playground, not the full platform. Say that the machine is a shared-host trust boundary and that the demo is not for a government election.
 
@@ -19,17 +19,17 @@ Nothing in this plan has been deployed. Do not treat a local port as a public UR
 
 The curated fiscal extract is `records/index.html` on this site and `demo/public-snapshot/` in the fiscal repository. File mode remains Harbor City only.
 
-## Commands that are not to be run until the owner says so
+## Authorized publication
 
-Apply the license first, using `release/pending-apache-2.0/APPLY.md` in each repository. Then, from each repository, with the candidate commit checked out:
+The owner authorized this procedure on 2026-12-03, after Apache-2.0 was applied. Copyright 2026 SoloNerds LLC. Do not add a tag. These commands publish source and the static site. They do not publish an operational database, a signing key, or a machine that holds a local demonstration directory.
 
 ```bash
-# Verifiable Governance, which has no remote yet
+# Verifiable Governance
 gh repo create Nimdy/Verifiable-Governance --public --source=. --remote=origin --description "Verify the vote. Follow the money. Verify the evidence."
 git push -u origin main
 gh api -X POST repos/Nimdy/Verifiable-Governance/pages -f build_type=legacy -f source[branch]=main -f source[path]=/
 
-# Verifiable Fiscal Ledger, which has no remote yet
+# Verifiable Fiscal Ledger
 gh repo create Nimdy/Verifiable-Fiscal-Ledger --public --source=. --remote=origin --description "Follow reported public money back to a source, a gap, or a check."
 git push -u origin main
 
@@ -37,11 +37,9 @@ git push -u origin main
 git push origin main
 ```
 
-Do not add a tag in those commands. A tag is a separate decision. GitHub Pages for the voting repository, if updated, should stay a static playground and must not point at a machine that holds `/tmp/vvp-demo`.
+GitHub Pages for the voting repository stays the static playground workflow. It must not point at a machine that holds `/tmp/vvp-demo`.
 
-## Prepared repository metadata
-
-Do not send these to GitHub until the owner authorizes publication.
+## Repository metadata
 
 | Repository | Description | Topics |
 | --- | --- | --- |
@@ -51,6 +49,6 @@ Do not send these to GitHub until the owner authorizes publication.
 
 The public release note is [RELEASE_NOTES.md](RELEASE_NOTES.md). Contribution and private vulnerability reporting stay in each repository's `CONTRIBUTING.md` and `SECURITY.md`.
 
-## Not in this step
+## Out of scope
 
-No DNS name, no GitHub Pages publish, no container registry, and no change to ZeroBandwidth Studio.
+No DNS name, no container registry, and no change to ZeroBandwidth Studio. The voting Pages site does not run the election host. The fiscal operational database is not a GitHub Pages site.

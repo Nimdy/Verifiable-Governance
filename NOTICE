@@ -1,0 +1,10 @@
+ZeroBandwidth Verifiable Governance
+Copyright 2026 SoloNerds LLC
+
+This NOTICE is attribution. It does not add a condition to the Apache License, Version 2.0, and it does not prohibit a field of use.
+
+Git history records the author as Zerobandwidth.
+
+This entry point vendors no third-party source. The two applications keep their own third-party lists.
+
+Product limits for elections, public-finance checks, the shared-host trust boundary, signer authorization, and formal verification are written in SECURITY.md and in each application's security documents. Those statements are not license terms.

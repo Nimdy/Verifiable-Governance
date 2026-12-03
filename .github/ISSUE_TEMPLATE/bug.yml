@@ -1,0 +1,10 @@
+name: Bug
+description: A defect in the public introduction or the static snapshot page
+title: "[bug] "
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you opened, what you saw, and what you expected. Do not paste credentials, signing keys, or database URLs.
+    validations:
+      required: true

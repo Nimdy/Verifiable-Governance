@@ -1,10 +1,10 @@
 # Research preview
 
-No tag. No public deployment. The Apache-2.0 text is prepared and is not applied. The copyright line `Copyright 2026 ZeroBandwidth` is not confirmed.
+Apache License, Version 2.0. Copyright 2026 SoloNerds LLC. No tag.
 
 ZeroBandwidth Verifiable Governance is an open-source public research preview for independently verifiable voting and public financial accountability. It is not a certified voting system, an independently audited financial platform, a quantum-resistant election system, or a formally verified implementation.
 
-Researchers, developers, cryptographers, auditors, and interested citizens are invited to read the record and contribute after the license is applied.
+Researchers, developers, cryptographers, auditors, and interested citizens are invited to read the record and contribute.
 
 ## What you can check
 
