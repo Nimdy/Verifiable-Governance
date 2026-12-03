@@ -24,7 +24,13 @@ This is the assessment for a public release candidate. It is not a certification
 
 ## Secret and redistribution review
 
-A scan of the current trees found no `BEGIN PRIVATE KEY` block and no such block in either application history. Database URLs that are committed are local test or compose strings: disposable fiscal tests, a seven-character writer literal in `scripts/qualify-phase4.ts`, and voting compose or qualify passwords of 3, 14, and 17 characters. They are not the operational fiscal password. That password stays in an uncommitted mode `0600` file. Before a public clone, replace the committed local passwords with environment variables. History will still contain the old literals. Do not rewrite history to hide them. Direct dependencies are MIT, except TypeScript which is Apache-2.0. Re-check transitive packages before publication.
+A scan of every blob in the three candidate histories found no private-key block. The words "BEGIN PRIVATE KEY" appear once, in this document, as a description of that scan.
+
+The operational fiscal passwords are 36 and 48 characters and are not present in any candidate blob. Historical lab literals from compose files and negative tests were offered to the fiscal roles on `127.0.0.1:5436`. Every attempt was rejected. Those literals are not usable against the current fiscal environment.
+
+The disposable voting database on `127.0.0.1:5433` accepts every password, including values that were never configured, because its authentication method is trust. Changing the role password would not revoke local access. That container was not altered. Active voting compose files now require passwords from the environment. The qualify scripts generate them into mode `0600` files. History still contains the old lab literals. Do not rewrite history to hide them.
+
+Direct fiscal dependencies are MIT, with ISC for `pg-int8` and `split2`, and Apache-2.0 for TypeScript. Voting also uses BSD-3-Clause `curve25519-dalek` and dual-licensed Rust crates. See each `docs/THIRD_PARTY.md`. The 118 MB observer bundle is gitignored and is not a tracked blob. Florida PDFs are not tracked. The tracked EDR workbooks under `test/fixtures/florida/` are the frozen public-record fixtures the tests already use.
 
 Do not publish:
 

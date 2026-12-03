@@ -1,6 +1,6 @@
 # Licensing recommendation
 
-No license is chosen by this repository. Do not add a `LICENSE` file until the owner says which one.
+No license is applied. Do not copy `release/pending-apache-2.0/LICENSE` into place until the owner says so. The file there is the unmodified Apache License, Version 2.0. Product limits in SECURITY.md are not field-of-use terms.
 
 ## Recommendation
 

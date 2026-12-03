@@ -1,0 +1,31 @@
+# Candidate tree intended for public distribution.
+# A clone also contains Git history. That history was scanned and was not rewritten.
+# Apache-2.0 text in release/pending-apache-2.0/ is prepared and not applied.
+# Not in this tree: operational databases, dumps, the observer bundle, private signing keys, trustee shares, bearer tokens, filled environment files, and ZeroBandwidth Studio.
+# This file cannot name the commit that adds it.
+.github/ISSUE_TEMPLATE/question.yml
+.gitignore
+.nojekyll
+CHANGELOG.md
+CONTRIBUTING.md
+README.md
+SECURITY.md
+design/IDENTITY.md
+docs/DEPLOYMENT.md
+docs/LICENSING.md
+docs/README.md
+docs/RELEASE_SECURITY.md
+docs/STRUCTURE.md
+docs/THIRD_PARTY.md
+docs/images/landing-1440.png
+docs/images/landing-390.png
+docs/images/records-1440.png
+docs/images/records-390.png
+index.html
+records/README.md
+records/index.html
+records/snapshot.json
+release/PUBLICATION_FILES.txt
+release/pending-apache-2.0/APPLY.md
+release/pending-apache-2.0/LICENSE
+release/pending-apache-2.0/NOTICE

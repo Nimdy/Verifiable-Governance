@@ -17,6 +17,28 @@ Nothing in this plan has been deployed. Do not treat a local port as a public UR
 - The voting public process does not open the registrar token, the casting token, or the coordinator key. The other local processes do. An administrator of the host can still read files.
 - Research pages stay available and labeled as research.
 
+The curated fiscal extract is `records/index.html` on this site and `demo/public-snapshot/` in the fiscal repository. File mode remains Harbor City only.
+
+## Commands that are not to be run until the owner says so
+
+Apply the license first, using `release/pending-apache-2.0/APPLY.md` in each repository. Then, from each repository, with the candidate commit checked out:
+
+```bash
+# Verifiable Governance, which has no remote yet
+gh repo create Nimdy/Verifiable-Governance --public --source=. --remote=origin --description "Verify the vote. Follow the money. Verify the evidence."
+git push -u origin main
+gh api -X POST repos/Nimdy/Verifiable-Governance/pages -f build_type=legacy -f source[branch]=main -f source[path]=/
+
+# Verifiable Fiscal Ledger, which has no remote yet
+gh repo create Nimdy/Verifiable-Fiscal-Ledger --public --source=. --remote=origin --description "Follow reported public money back to a source, a gap, or a check."
+git push -u origin main
+
+# Verifiable Voting Platform, which already has origin
+git push origin main
+```
+
+Do not add a tag in those commands. A tag is a separate decision. GitHub Pages for the voting repository, if updated, should stay a static playground and must not point at a machine that holds `/tmp/vvp-demo`.
+
 ## Not in this step
 
 No DNS name, no GitHub Pages publish, no container registry, and no change to ZeroBandwidth Studio.
