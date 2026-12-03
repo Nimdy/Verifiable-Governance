@@ -1,0 +1,9 @@
+name: Question
+description: About the public introduction
+title: "[question] "
+body:
+  - type: textarea
+    attributes:
+      label: Question
+    validations:
+      required: true

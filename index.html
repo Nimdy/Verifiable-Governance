@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZeroBandwidth Verifiable Governance</title>
+<meta name="description" content="Verify the vote. Follow the money. Verify the evidence.">
+<style>
+  :root { --ink:#172033; --muted:#3e4553; --paper:#f3efe4; --card:#fffdf8; --line:#d9d0c1; --seal:#0e4d45; --seal-ink:#f7f4ec; --brass:#8c6239; --caution:#8a3b12; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:18px/1.55 "Source Sans 3", "Segoe UI", sans-serif; }
+  a { color:var(--seal); }
+  .skip { position:absolute; left:-999px; background:#fff; padding:.5rem 1rem; }
+  .skip:focus { left:1rem; top:1rem; }
+  header, main, footer { padding:1.25rem clamp(1rem, 4vw, 4rem); }
+  header { display:flex; justify-content:space-between; gap:1rem; align-items:center; flex-wrap:wrap; border-bottom:1px solid var(--line); background:var(--card); position:sticky; top:0; }
+  .brand { display:flex; gap:.75rem; align-items:center; }
+  .brand p { margin:0; }
+  .kicker { font:700 .72rem/1.2 system-ui, sans-serif; letter-spacing:.16em; text-transform:uppercase; color:var(--brass); }
+  h1, h2, h3 { font-family:"Source Serif 4", Georgia, serif; font-weight:650; line-height:1.12; }
+  h1 { font-size:clamp(2.4rem, 6vw, 4.6rem); margin:.3rem 0 .6rem; max-width:16ch; }
+  .lede { font-size:1.25rem; max-width:38rem; }
+  .hero { display:grid; grid-template-columns:minmax(0, 1.4fr) minmax(16rem, .8fr); gap:1.5rem; align-items:end; padding-bottom:1rem; }
+  .seal-card { background:var(--seal); color:var(--seal-ink); padding:1.25rem; }
+  .seal-card h2 { margin-top:0; font-size:1.4rem; }
+  .seal-card a { color:var(--seal-ink); }
+  nav a, .actions a { display:inline-flex; align-items:center; min-height:44px; margin:.25rem .35rem .25rem 0; padding:.4rem .8rem; border:1px solid var(--line); background:var(--card); text-decoration:none; border-radius:999px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap:.8rem; }
+  article { background:var(--card); border:1px solid var(--line); border-top:3px solid var(--seal); padding:1rem 1.05rem; }
+  article span { display:block; color:var(--muted); margin-top:.35rem; }
+  .limits { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap:1rem; margin-top:1rem; }
+  .limits ul { margin:.4rem 0 0; padding-left:1.1rem; }
+  footer { color:var(--muted); border-top:1px solid var(--line); }
+  :focus-visible { outline:3px solid var(--seal); outline-offset:2px; }
+  @media (max-width:800px) { .hero { grid-template-columns:1fr; } header { position:static; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <div class="brand">
+    <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="4" fill="#0e4d45"/><path d="M10 24h12M26 16v16M18 24l8-8M26 24h12" stroke="#f7f4ec" stroke-width="2.2" fill="none"/></svg>
+    <div>
+      <p class="kicker">ZeroBandwidth</p>
+      <p>Verifiable Governance</p>
+    </div>
+  </div>
+  <nav aria-label="Page">
+    <a href="#explore">Explore</a>
+    <a href="#limits">Limits</a>
+    <a href="#docs">Documentation</a>
+  </nav>
+</header>
+<main id="content">
+  <section class="hero">
+    <div>
+      <p class="kicker">Civic technology you can inspect</p>
+      <h1>Verify the vote. Follow the money. Verify the evidence.</h1>
+      <p class="lede">Two standalone applications. One shows a synthetic election you can check. The other shows public financial records and the files they came from. Neither one asks you to trust a slogan in place of the record.</p>
+    </div>
+    <aside class="seal-card">
+      <h2>Start with a question</h2>
+      <p>Where did the public money come from? Where was it reported as spent? Is this ballot in the record? What can the check not prove?</p>
+      <p>The applications are not deployed from this page. Run them on your own computer, from the repositories named below.</p>
+    </aside>
+  </section>
+  <section id="explore">
+    <h2>Choose an entry</h2>
+    <div class="grid">
+      <article><h3>Explore public finances</h3><span>Verifiable Fiscal Ledger reads stored publisher figures. Open it locally with <code>npm start</code> in that repository. File mode is the synthetic Harbor City example and does not open a government database.</span></article>
+      <article><h3>Follow revenue and spending</h3><span>Revenue, spending, budgets, and contracts are separate pages. An obligation is not a payment. A parent total is not added to its children.</span></article>
+      <article><h3>Try a demonstration election</h3><span>Verifiable Voting Platform walks through create, register, cast, publish, and check. The names are invented. It is not a government election.</span></article>
+      <article><h3>Verify a record</h3><span>Fiscal verification separates membership, signature, ledger identity, authorization, witness, and completeness. Voting verification checks a published tally and inclusion. Each sentence is narrower than “this is true.”</span></article>
+      <article><h3>Learn how it works</h3><span>Each repository has a user guide and an architecture document. The short version: signed prefixes and a public bulletin, not a blockchain you must trust.</span></article>
+      <article><h3>Mathematics and cryptography</h3><span>Research rooms keep experiments, formal models, and negative findings. They are not the default tour. Riemann samples are not an improvement to the encryption. The Lean models do not prove the running code.</span></article>
+      <article><h3>Read the documentation</h3><span><a href="docs/README.md">Documentation map</a>. Historical engineering ledgers stay in each application repository and are not this front door.</span></article>
+      <article><h3>Contribute</h3><span><a href="CONTRIBUTING.md">Contributing</a>. No license is selected yet. Do not send code under an assumed grant. Security reports stay private. See <a href="SECURITY.md">SECURITY.md</a>.</span></article>
+    </div>
+  </section>
+  <section id="limits">
+    <h2>What this ecosystem will not claim</h2>
+    <div class="limits">
+      <div>
+        <h3>Elections</h3>
+        <ul>
+          <li>Not for binding government elections.</li>
+          <li>Digital ballots are not software-independent.</li>
+          <li>The demonstration host is a shared-host trust boundary.</li>
+          <li>No external cryptographic review is complete.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Money</h3>
+        <ul>
+          <li>A signature is not proof the publisher was right.</li>
+          <li>Signer authorization for the stored checkpoints is not established.</li>
+          <li>No budget-to-actual comparison is established.</li>
+          <li>Harbor City is synthetic. A discrepancy is not fraud.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="docs">
+    <h2>Repositories</h2>
+    <div class="grid">
+      <article><h3>Verifiable-Governance</h3><span>This directory. A proposed public entry. It is not a remote repository and it has not been published.</span></article>
+      <article><h3>Verifiable-Fiscal-Ledger</h3><span>Standalone finance application. Qualified locally. Not pushed for this presentation.</span></article>
+      <article><h3>Verifiable-Voting-Platform</h3><span>Standalone election application. The published GitHub history is older than the local qualification. This presentation was not pushed.</span></article>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>ZeroBandwidth Verifiable Governance. No license selected. No public deployment. Not a government system.</p>
+</footer>
+</body>
+</html>
