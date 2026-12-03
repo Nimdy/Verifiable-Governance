@@ -39,6 +39,18 @@ git push origin main
 
 Do not add a tag in those commands. A tag is a separate decision. GitHub Pages for the voting repository, if updated, should stay a static playground and must not point at a machine that holds `/tmp/vvp-demo`.
 
+## Prepared repository metadata
+
+Do not send these to GitHub until the owner authorizes publication.
+
+| Repository | Description | Topics |
+| --- | --- | --- |
+| Nimdy/Verifiable-Governance | Verify the vote. Follow the money. Verify the evidence. | `research-preview`, `voting`, `public-finance`, `cryptography`, `verifiable-governance` |
+| Nimdy/Verifiable-Fiscal-Ledger | Follow reported public money back to a source, a gap, or a check. | `research-preview`, `public-finance`, `transparency`, `cryptography`, `verifiable-governance` |
+| Nimdy/Verifiable-Voting-Platform | Run a synthetic election and check the public record. A research preview, not a certified voting system. | `research-preview`, `voting`, `cryptography`, `elections`, `verifiable-governance` |
+
+The public release note is [RELEASE_NOTES.md](RELEASE_NOTES.md). Contribution and private vulnerability reporting stay in each repository's `CONTRIBUTING.md` and `SECURITY.md`.
+
 ## Not in this step
 
 No DNS name, no GitHub Pages publish, no container registry, and no change to ZeroBandwidth Studio.

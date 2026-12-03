@@ -31,5 +31,6 @@ The applications stay standalone. They do not import each other's cryptography. 
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [SECURITY.md](SECURITY.md)
 - [CHANGELOG.md](CHANGELOG.md)
+- [docs/RELEASE_NOTES.md](docs/RELEASE_NOTES.md)
 
 Each application keeps its own operator guide, threat model, and qualification evidence.
